@@ -1,0 +1,27 @@
+*{
+    border: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: lightslategray;
+    padding: 10px;
+    box-shadow: 5px 5px 5px grey;
+    border-radius: 20px;
+    border: 2px solid white;
+ }
+ .list-items{
+    list-style-type:none;
+    background: skyblue;
+    padding: 20px;
+    margin: 5px;
+    width: 500px;
+    text-align: center;
+    border: 1px solid white;
+    border-left: 2px solid black;
+ }
